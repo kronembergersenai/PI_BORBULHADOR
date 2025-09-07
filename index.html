@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>DA TEORIA A PRÁTICA COM MODELO DE BORBULHADOR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>DA TEORIA A PRÁTICA COM MODELO DE BORBULHADOR</h1>
+  </header>
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="cenario">Cenário Prático</button>
+    <button class="tab-btn" data-tab="desafios">Desafios e Integração</button>
+    <button class="tab-btn" data-tab="registro">Registro de Dados</button>
+    <button class="tab-btn" data-tab="solucoes">Soluções e Estratégias</button>
+  </nav>
+  <section id="cenario" class="tab-content active">
+    <h2>Cenário Prático</h2>
+    <p>Sistema de borbulhamento em tanque aberto com transmissor LD301 integrando sinal ao CLP Siemens S7-1215.</p>
+	<p>Uma estação de tratamento de água utiliza tanques abertos para armazenar líquidos. Para monitorar o nível do líquido,</p>
+	</p>é implementado um sistema de borbulhamento com um transmissor de pressão LD301 SMAR.</p> 
+	</p>O transmissor mede a pressão hidrostática no fundo do tubo de borbulhamento, convertendo-a em</p>
+	</p>sinal de corrente (4–20 mA), proporcional à altura da coluna de líquido.</p>
+  </section>
+  <section id="desafios" class="tab-content">
+    <h2>Desafios</h2>
+    <ul>
+	<li>⚠️ Desafios Técnicos<li>
+      <li>Integração do LD301 Smar com o CLP e ajuste do sinal.</li>
+      <li>Conversão de sinal analógico para digital no CLP S7-1215 DC/DC/DC.<li>
+      <li>Configuração dos blocos NormX e ScaleX para interpretar corretamente os dados do transmissor.<li>
+      <li>Ruído elétrico interferindo na leitura do sinal 4–20 mA.<li>
+      <li>Calibração do sistema para garantir que a pressão corresponda ao nível real do líquido.<li>
+      <li>Integração com supervisório Elipse E3 e visualização via IHM KTP700 Basic e Node-RED.<li>
+    </ul>
+  </section>
+  <section id="registro" class="tab-content">
+    <h2>Registro de Dados</h2>
+	<p>Coleta de dados, histórico de níveis, praticidade de exportação e importância para manutenção preditiva.</p>
+	<p>📊 Importância do Registro de Dados <p>
+ <p>Permite monitoramento contínuo do nível do tanque.<p> 
+ <p>Garante rastreabilidade e segurança operacional.<p>
+ <p>Facilita diagnóstico de falhas e manutenção preditiva.<p>
+ <p>Apoia decisões operacionais com base em dados históricos.<p>
+    <button onclick="downloadFile('historico.csv')">Baixar Registro Exemplo CSV</button>
+  </section>
+  <section id="solucoes" class="tab-content">
+    <h2>Soluções e Estratégias</h2>
+    <ol>
+      <li>Dimensionar adequadamente a interface analógica.</li>
+      <li>Utilizar blocos NormX e ScaleX no TIA Portal.</li>
+      <li>Implementar download/exportação dos dados.</li>
+    </ol>
+  </section>
+  <footer>
+    <p>SENAI Petrópolis - Projeto Integrador | Instrutor: Kronemberger</p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

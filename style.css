@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f6f7fb;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: linear-gradient(90deg, #406880 0%, #862434 100%);
+  color: #fff;
+  text-align: center;
+  padding: 1em 0;
+}
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin: 2em 0 1em 0;
+}
+.tab-btn {
+  background: #1ca2a2;
+  border: none;
+  color: #fff;
+  padding: 1em 2em;
+  margin: 0 1px;
+  cursor: pointer;
+  border-radius: 8px 8px 0 0;
+  font-size: 1em;
+  transition: background 0.3s;
+}
+.tab-btn.active {
+  background: #ff7900;
+  color: #fff;
+}
+.tab-content {
+  display: none;
+  background: #fff;
+  margin: 0 10% 2em 10%;
+  padding: 2em;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 4px 14px rgba(40,60,80,0.07);
+}
+.tab-content.active {
+  display: block;
+  animation: fadein 0.4s;
+}
+@keyframes fadein {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+footer {
+  background: #406880;
+  color: #fff;
+  text-align: center;
+  padding: 1em 0;
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+}
+button {
+  border-radius: 6px;
+  margin: 1em 0 0 0;
+  padding: 0.7em 1.2em;
+  border: none;
+  background: #1ca2a2;
+  color: #fff;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover {
+  background: #145c6e;
+}
